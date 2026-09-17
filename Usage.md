@@ -25,7 +25,7 @@ Click the icon again on the same site to disable it (also reloads the tab).
 
 ## Choosing which features are active
 
-The Options page lets you toggle each feature independently, see [[Features](https://claude.ai/chat/Features)](Features) for what each one does. Turning individual toggles off does not disable the extension on a site, it only narrows what it does there.
+The Options page lets you toggle each feature independently, see [Features](https://github.com/fvcified/idle-out_alive-in/wiki/Features) for what each one does. Turning individual toggles off does not disable the extension on a site, it only narrows what it does there.
 
 ## Factory reset
 
