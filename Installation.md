@@ -14,4 +14,4 @@ There is currently no store listing, so the extension must be loaded manually (u
 
 On first install, the Options page opens automatically. It stays closed by default afterward. You can always reopen it by right clicking the toolbar icon and choosing **Options**, or from the extensions management page.
 
-See [[Usage](https://claude.ai/chat/Usage)](Usage) for how to actually enable the extension on a site.
+See [Usage](https://github.com/fvcified/idle-out_alive-in/wiki/Usage) for how to actually enable the extension on a site.
