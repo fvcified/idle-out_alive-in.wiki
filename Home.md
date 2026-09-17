@@ -5,11 +5,11 @@
 <p>The extension is <strong>OFF by default</strong> on every site. You choose which hostnames it runs on.</p>
 <h2>Wiki Pages</h2>
 <ul>
-<li><a href="https://github.com/fvcified/idle-out_alive-in/wiki/Installation">Installation</a></li>
-<li><a href="https://github.com/fvcified/idle-out_alive-in/wiki/Usage">Usage</a></li>
-<li><a href="https://github.com/fvcified/idle-out_alive-in/wiki/Features">Features</a></li>
-<li><a href="https://github.com/fvcified/idle-out_alive-in/wiki/Policies">Policies</a></li>
 <li><a href="https://github.com/fvcified/idle-out_alive-in/wiki/FAQ">FAQ</a></li>
+<li><a href="https://github.com/fvcified/idle-out_alive-in/wiki/Features">Features</a></li>
+<li><a href="https://github.com/fvcified/idle-out_alive-in/wiki/Installation">Installation</a></li>
+<li><a href="https://github.com/fvcified/idle-out_alive-in/wiki/Policies">Policies</a></li>
+<li><a href="https://github.com/fvcified/idle-out_alive-in/wiki/Usage">Usage</a></li>
 </ul>
 <h2>Quick Overview</h2>
 
