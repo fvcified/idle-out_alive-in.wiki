@@ -22,7 +22,7 @@
 
 ### Does this work on Firefox?
 
-> The extension targets Manifest V3 (Chromium based browsers: Chrome, Edge, Whale, Opera, Brave, etc). Firefox support has not been tested.
+> Yes, Firefox is supported starting from version 128. See [Installation](https://github.com/fvcified/idle-out_alive-in/wiki/Installation) for how to load it manually. Note that Firefox only supports temporary add-ons for unsigned extensions, so the extension will be unloaded when Firefox is closed unless it is signed via [AMO](https://addons.mozilla.org).
 
 ### Is this affiliated with "Always Active Window"?
 
