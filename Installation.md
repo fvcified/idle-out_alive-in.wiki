@@ -6,7 +6,7 @@ There is currently no store listing, so the extension must be loaded manually (u
 
 1. Download or clone this repository
 2. `npm install`
-3. `npm run build` this compiles the source into a `dist/` folder
+3. `npm run build` (compiles the source into a `dist/` folder)
 4. Open `chrome://extensions` (or `edge://extensions`)
 5. Turn on **Developer mode** (top right corner)
 6. Click **Load unpacked**
