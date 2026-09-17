@@ -2,11 +2,11 @@
 
 ### Why is nothing happening on my site?
 
-The extension is off everywhere by default. Click the toolbar icon on that site, or add its hostname in the Options page under Active Sites. See [[Usage](https://claude.ai/chat/Usage)](Usage).
+The extension is off everywhere by default. Click the toolbar icon on that site, or add its hostname in the Options page under Active Sites. See [Usage](https://github.com/fvcified/idle-out_alive-in/wiki/Usage).
 
 ### A site broke after I enabled the extension, what do I do?
 
-Some sites rely on the events this extension blocks (for example auto-saving on `blur`, or pausing media on `visibilitychange`). Use [[Policies](https://claude.ai/chat/Policies)](Policies) to unblock specific events only on that hostname, instead of disabling the extension entirely.
+Some sites rely on the events this extension blocks (for example auto-saving on `blur`, or pausing media on `visibilitychange`). Use [Policies](https://github.com/fvcified/idle-out_alive-in/wiki/Policies) to unblock specific events only on that hostname, instead of disabling the extension entirely.
 
 ### What does the ON badge on the toolbar icon mean?
 
@@ -26,7 +26,7 @@ The extension targets Manifest V3 (Chromium based browsers: Chrome, Edge, Whale,
 
 ### Is this affiliated with "Always Active Window"?
 
-No. Part of the technical approach was inspired by [[Always Active Window](https://webextension.org/listing/always-active.html)](https://webextension.org/listing/always-active.html), but this is a separate, independent project.
+No. Part of the technical approach was inspired by [Always Active Window](https://webextension.org/listing/always-active.html), but this is a separate, independent project.
 
 ### Can I use or modify this for my own extension?
 
