@@ -5,10 +5,12 @@ There is currently no store listing, so the extension must be loaded manually (u
 ## Chrome / Edge / Whale / other Chromium browsers
 
 1. Download or clone this repository
-2. Open `chrome://extensions` (or `edge://extensions`)
-3. Turn on **Developer mode** (top right corner)
-4. Click **Load unpacked**
-5. Select the folder where you downloaded/cloned this repository
+2. `npm install`
+3. `npm run build` — this compiles the source into a `dist/` folder
+4. Open `chrome://extensions` (or `edge://extensions`)
+5. Turn on **Developer mode** (top right corner)
+6. Click **Load unpacked**
+7. Select the `dist/` folder inside the repo, not the repo root
 
 ## After installing
 
