@@ -5,11 +5,11 @@
 <p>The extension is <strong>OFF by default</strong> on every site. You choose which hostnames it runs on.</p>
 <h2>Wiki Pages</h2>
 <ul>
-<li><a href="https://github.com/fvcified/idle-out_alive-in/wiki/Installation">Installation</a></li>
-<li><a href="https://github.com/fvcified/idle-out_alive-in/wiki/Usage">Usage</a></li>
-<li><a href="https://github.com/fvcified/idle-out_alive-in/wiki/Features">Features</a></li>
-<li><a href="https://github.com/fvcified/idle-out_alive-in/wiki/Policies">Policies</a></li>
-<li><a href="https://github.com/fvcified/idle-out_alive-in/wiki/FAQ">FAQ</a></li>
+<li><a href="https://claude.ai/chat/Installation">Installation</a></li>
+<li><a href="https://claude.ai/chat/Usage">Usage</a></li>
+<li><a href="https://claude.ai/chat/Features">Features</a></li>
+<li><a href="https://claude.ai/chat/Policies">Policies</a></li>
+<li><a href="https://claude.ai/chat/FAQ">FAQ</a></li>
 </ul>
 <h2>Quick Overview</h2>
 
@@ -17,7 +17,7 @@
 -- | --
 Manifest version | 3
 Default state | Off everywhere, opt-in per hostname
-Permissions | storage, tabs, <all_urls> (host permission)
+Permissions | storage, tabs, all_urls (host permission)
 
 
 <h2>Credit</h2>
@@ -45,7 +45,7 @@ The extension is **OFF by default** on every site. You choose which hostnames it
 |---|---|
 | Manifest version | 3 |
 | Default state | Off everywhere, opt-in per hostname |
-| Permissions | `storage`, `tabs`, `<all_urls>` (host permission) |
+| Permissions | storage, tabs, all_urls (host permission) |
 
 ## Credit
 
