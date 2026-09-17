@@ -18,6 +18,7 @@
 Manifest version | 3
 Default state | Off everywhere, opt-in per hostname
 Permissions | storage, tabs, all_urls (host permission)
+Supported browsers | Chrome, Edge, Whale, and other Chromium browsers; Firefox 128+
 
 
 <h2>Credit</h2>
